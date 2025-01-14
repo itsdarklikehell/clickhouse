@@ -28,3 +28,10 @@ FROM system.query_log
 GROUP BY query
 ORDER BY query_count DESC ;
 ```
+
+## Find out data types
+
+```sql
+DESCRIBE ...
+# DESCRIBE s3('<url>')
+```
